@@ -1,0 +1,231 @@
+10_106x56.txt: Sony Ericsson Live With Walkman 106.00 X 56.50
+10_247x157.txt: Samsung Galaxy TAB A7 10.4 2020 247.60 X 157.40
+10_247x157.txt: Samsung Galaxy TAB A7 10.4 2022 247.60 X 157.40
+11_104x57.txt: Samsung Galaxy Pocket Plus S5301 104.90 X 57.90
+11_113x56.txt: T Mobile Mytouch 3G Fender Edition 113.00 X 56.00
+11_129x68.txt: Samsung Galaxy S II Skyrocket I727 129.80 X 68.80
+11_130x70.txt: Samsung Galaxy S II Epic 4G Touch 130.00 X 70.00
+12_103x57.txt: Samsung Galaxy Pocket Duos S5302 103.90 X 57.90
+12_129x66.txt: Motorola Moto E Dual SIM 2ND GEN 129.90 X 66.80
+12_141x72.txt: Microsoft Lumia 640 LTE Dual SIM 141.30 X 72.20
+134_162x75.txt: Honor Magic6 RSR Porsche Design 162.50 X 75.80
+134_162x75.txt: Huawei Mate 40 RS Porsche Design 162.90 X 75.50
+134_162x75.txt: Huawei Mate 50 RS Porsche Design 162.10 X 75.50
+139_163x76.txt: Xiaomi Redmi Note 11 PRO China 163.70 X 76.20
+139_163x76.txt: Xiaomi Redmi Note 11 PRO Plus 5G 163.70 X 76.20
+139_163x76.txt: ZTE Nubia Redmagic 11 PRO China 163.80 X 76.50
+139_163x76.txt: ZTE Nubia Redmagic 11 PRO Plus 163.80 X 76.50
+139_163x76.txt: ZTE Nubia Redmagic 11S PRO China 163.80 X 76.50
+139_163x76.txt: ZTE Nubia Redmagic 11S PRO Plus 163.80 X 76.50
+139_163x76.txt: ZTE Nubia Redmagic 10 PRO Plus 163.40 X 76.10
+139_163x76.txt: ZTE Nubia Redmagic 10Spro Plus 163.40 X 76.10
+139_163x76.txt: Vivo Iqoo NEO10 PRO Plus China 163.80 X 76.60
+13_110x59.txt: Samsung Galaxy Music Duos S6012 110.10 X 59.00
+13_126x66.txt: Samsung Galaxy S Relay 4G T699 126.00 X 66.00
+13_126x66.txt: Motorola Photon Q 4G LTE XT897 126.50 X 66.00
+13_128x65.txt: Samsung Galaxy ACE Style LTE G357 128.90 X 65.80
+14_131x65.txt: Micromax Canvas Blaze 4G Plus Q414 131.00 X 65.50
+14_131x65.txt: Blackberry Porsche Design P 9982 131.00 X 65.60
+14_173x77.txt: Asus ROG Phone 6 Batman Edition 173.00 X 77.00
+14_173x77.txt: Asus ROG Phone 6 Diablo Immortal Edition 173.00 X 77.00
+14_173x77.txt: Asus Smartphone FOR Snapdragon Insiders 173.20 X 77.30
+16_113x61.txt: Samsung Star Deluxe Duos S5292 113.00 X 61.90
+16_113x61.txt: Samsung Galaxy Fame Lite Duos S6792L 113.20 X 61.60
+16_113x61.txt: Samsung Galaxy Fame Lite S6790 113.20 X 61.60
+16_151x72.txt: HTC ONE M9 Plus Supreme Camera 151.00 X 72.00
+17_111x58.txt: Alcatel OT-800 ONE Touch Chrome 111.00 X 58.20
+17_111x58.txt: Alcatel OT-800 ONE Touch Tribe 111.00 X 58.20
+17_121x63.txt: Samsung Galaxy ACE II X S7560M 121.50 X 63.10
+17_121x63.txt: Samsung Galaxy Trend II Duos S7572 121.50 X 63.10
+17_121x63.txt: Samsung I8190 Galaxy S III Mini 121.60 X 63.00
+17_121x63.txt: Samsung I8200 Galaxy S III Mini VE 121.60 X 63.00
+17_121x63.txt: Samsung Galaxy Victory 4G LTE L300 121.90 X 63.50
+17_121x63.txt: Samsung Galaxy S Blaze 4G T769 121.90 X 63.00
+17_139x71.txt: Samsung Galaxy S4 Active LTE-A 139.70 X 71.30
+17_139x71.txt: Samsung I9295 Galaxy S4 Active 139.70 X 71.30
+18_112x61.txt: Samsung Galaxy ACE Advance S6800 112.70 X 61.50
+18_115x49.txt: Vertu Ascent TI Damascus Steel 115.50 X 49.00
+197_164x76.txt: ZTE Nubia Redmagic 8S PRO Plus 164.00 X 76.40
+197_164x76.txt: ZTE Nubia Redmagic 9S PRO Plus 164.00 X 76.40
+197_164x76.txt: Xiaomi Redmi Note 11 PRO Plus 5G India 164.20 X 76.10
+197_164x76.txt: Xiaomi Redmi Note 10 PRO India 164.50 X 76.20
+19_154x74.txt: Asus Zenfone 4 Selfie PRO ZD552KL 154.00 X 74.80
+20_151x76.txt: Asus Zenfone 3 Deluxe 5.5 ZS550KL 151.50 X 76.70
+20_153x77.txt: Verykool S5524 Maverick III JR. 153.00 X 77.00
+21_126x65.txt: Samsung Galaxy Stratosphere II I415 126.20 X 65.50
+22_147x72.txt: Gigabyte Gsmart Guru White Edition 147.00 X 72.10
+23_119x62.txt: Sony Ericsson Xperia Play Cdma 119.00 X 62.00
+23_122x64.txt: LG Optimus Black White Version 122.00 X 64.00
+23_122x64.txt: Samsung Galaxy Stellar 4G I200 122.00 X 64.00
+23_122x64.txt: Samsung I9010 Galaxy S Giorgio Armani 122.50 X 64.20
+23_45x45.txt: Motorola Moto 360 Sport 1ST GEN 45.00 X 45.00
+25_123x63.txt: Samsung I9070 Galaxy S Advance 123.20 X 63.00
+25_137x68.txt: Micromax A290 Canvas Knight Cameo 137.00 X 68.00
+26_141x70.txt: Motorola Moto G 4G Dual SIM 2ND GEN 141.50 X 70.70
+26_141x70.txt: Motorola Moto G Dual SIM 2ND GEN 141.50 X 70.70
+276_163x75.txt: Xiaomi Redmi Note 10 PRO China 163.30 X 75.90
+27_148x72.txt: Asus Zenfone 5 Lite A502CG 2014 148.20 X 72.80
+28_154x76.txt: Asus Zenfone 4 MAX Plus ZC554KL 154.00 X 76.90
+28_154x76.txt: Asus Zenfone 4 MAX PRO ZC554KL 154.00 X 76.90
+2_106x61.txt: Samsung Galaxy Star Trios S5283 106.00 X 61.00
+2_110x63.txt: Samsung Galaxy Y PRO Duos B5512 110.80 X 63.50
+2_115x67.txt: Blackberry Porsche Design P 9531 115.00 X 67.00
+2_115x67.txt: Blackberry Porsche Design P 9981 115.00 X 67.00
+2_175x256.txt: Prestigio Multipad 10.1 Ultimate 175.00 X 256.80
+2_175x256.txt: Prestigio Multipad 10.1 Ultimate 3G 175.00 X 256.80
+2_192x116.txt: Prestigio Multipad 7.0 Ultra Plus 192.00 X 116.00
+2_192x116.txt: Prestigio Multipad 7.0 Ultra Plus NEW 192.00 X 116.00
+2_198x123.txt: Prestigio Multipad 7.0 Prime 3G 198.00 X 123.00
+2_198x123.txt: Prestigio Multipad 7.0 Prime DUO 3G 198.00 X 123.00
+2_204x158.txt: Prestigio Multipad 2 Ultra DUO 8.0 204.00 X 158.00
+2_204x158.txt: Prestigio Multipad 2 Ultra DUO 8.0 3G 204.00 X 158.00
+2_207x164.txt: Prestigio Multipad 8.0 Ultra DUO 207.00 X 164.00
+2_207x164.txt: Prestigio Multipad Note 8.0 3G 207.00 X 164.00
+2_208x137.txt: Samsung Galaxy TAB A 8.0 & S PEN 2015 208.40 X 137.90
+2_219x128.txt: Samsung Galaxy TAB PRO 8.4 3G LTE 219.00 X 128.50
+2_242x170.txt: Samsung Galaxy TAB Active4 PRO 242.90 X 170.20
+2_242x170.txt: Samsung Galaxy TAB Active5 PRO 242.90 X 170.20
+2_245x149.txt: Samsung Galaxy TAB A 10.1 2019 245.20 X 149.40
+2_260x170.txt: Prestigio Multipad 4 Quantum 10.1 260.00 X 170.00
+2_260x170.txt: Prestigio Multipad 4 Quantum 10.1 3G 260.00 X 170.00
+2_73x45.txt: Sony Ericsson Jalou D&G Edition 73.00 X 45.00
+2_90x52.txt: Sony Ericsson Xperia X10 Mini PRO 90.00 X 52.00
+30_152x75.txt: Tecno Camon CX Manchester City LE 152.80 X 75.80
+33_163x78.txt: Xiaomi Redmi Note 15 PRO Plus China 163.30 X 78.30
+33_163x78.txt: Xiaomi Redmi Note 17 PRO China 163.50 X 78.30
+33_163x78.txt: Xiaomi Redmi Note 15 PRO China 163.60 X 78.10
+34_142x72.txt: Motorola Moto G Dual SIM 3RD GEN 142.10 X 72.40
+34_142x72.txt: Micromax Canvas Xpress 4G Q413 142.70 X 72.80
+36_142x71.txt: Allview X2 Soul Style Plus Platinum 142.40 X 71.20
+36_154x75.txt: Samsung Galaxy S6 Edge Plus Duos 154.40 X 75.80
+36_154x75.txt: Samsung Galaxy S6 Edge Plus USA 154.40 X 75.80
+37_153x75.txt: Micromax Canvas Evok Note E453 153.00 X 75.00
+3_126x68.txt: Spice MI-423 Smart FLO Ivory 2 126.30 X 68.60
+3_148x78.txt: Spice MI-504 Smart FLO Mettle 5X 148.50 X 78.90
+3_151x78.txt: Microsoft Lumia 950 XL Dual SIM 151.90 X 78.40
+3_179x83.txt: Ulefone Armor 26 Ultra Walkie-Talkie 179.00 X 83.00
+3_196x133.txt: Samsung Galaxy TAB 7.7 LTE I815 196.60 X 133.10
+3_204x154.txt: Prestigio Multipad 4 Ultimate 8.0 3G 204.00 X 154.00
+3_204x154.txt: Prestigio Multipad 2 Prime DUO 8.0 204.20 X 154.80
+3_216x139.txt: Motorola Droid Xyboard 8.2 MZ609 216.00 X 139.00
+3_216x139.txt: Motorola Xoom 2 Media Edition 3G MZ608 216.00 X 139.00
+3_216x139.txt: Motorola Xoom 2 Media Edition MZ607 216.00 X 139.00
+3_242x166.txt: Samsung Galaxy TAB A 9.7 & S PEN 242.50 X 166.80
+3_243x171.txt: Samsung Galaxy TAB PRO 10.1 LTE 243.10 X 171.40
+3_246x159.txt: Huawei Matepad PRO 10.8 5G 2019 246.00 X 159.00
+3_260x177.txt: Motorola Xoom Media Edition MZ505 260.00 X 177.00
+3_261x166.txt: Ulefone Armor PAD 4 Ultra Thermal 261.70 X 166.80
+3_39x34.txt: Apple Watch Edition Series 2 38MM 39.20 X 34.00
+3_42x35.txt: Apple Watch Edition 42MM 1ST GEN 42.00 X 35.90
+3_42x35.txt: Apple Watch Sport 42MM 1ST GEN 42.00 X 35.90
+40_158x73.txt: Huawei Mate 30 RS Porsche Design 158.10 X 73.10
+42_46x46.txt: Motorola Moto 360 46MM 2ND GEN 46.00 X 46.00
+42_46x46.txt: Huawei Watch GT 3 Porsche Design 46.60 X 46.60
+42_46x46.txt: Huawei Watch GT 2 Porsche Design 46.70 X 46.70
+43_124x64.txt: Gigabyte Gsmart T4 Lite Edition 124.50 X 64.00
+43_159x76.txt: Asus Zenfone MAX PRO M1 ZB601KL ZB602K 159.00 X 76.00
+43_159x76.txt: Asus Zenfone MAX Plus M2 ZB634KL 159.20 X 76.20
+46_157x75.txt: Asus Zenfone MAX PRO M2 ZB631KL 157.90 X 75.50
+4_193x116.txt: Samsung Galaxy TAB 3 Lite 7.0 3G 193.40 X 116.40
+4_193x116.txt: Samsung Galaxy TAB 3 Lite 7.0 VE 193.40 X 116.40
+4_200x134.txt: Apple Ipad Mini WI-FI Plus Cellular 200.00 X 134.70
+4_230x157.txt: Samsung Galaxy TAB 8.9 4G P7320T 230.90 X 157.80
+4_230x157.txt: Samsung Galaxy TAB 8.9 LTE I957 230.90 X 157.80
+4_244x154.txt: Samsung Galaxy TAB S6 Lite 2020 244.50 X 154.30
+4_244x154.txt: Samsung Galaxy TAB S6 Lite 2022 244.50 X 154.30
+4_244x154.txt: Samsung Galaxy TAB S6 Lite 2024 244.50 X 154.30
+4_262x180.txt: Samsung Galaxy Note 10.1 N8000 262.00 X 180.00
+4_262x180.txt: Samsung Galaxy Note 10.1 N8010 262.00 X 180.00
+4_262x180.txt: Samsung Galaxy Note LTE 10.1 N8020 262.00 X 180.00
+4_262x180.txt: Asus Transformer PAD Infinity 700 LTE 262.90 X 180.80
+4_295x204.txt: Samsung Galaxy Note PRO 12.2 LTE 295.60 X 204.00
+4_295x204.txt: Samsung Galaxy TAB PRO 12.2 3G 295.60 X 204.00
+4_295x204.txt: Samsung Galaxy TAB PRO 12.2 LTE 295.60 X 204.00
+4_295x204.txt: Samsung Galaxy Note PRO 12.2 3G 295.50 X 204.00
+4_46x40.txt: Apple Watch Series 12 Aluminum 46.00 X 40.00
+50_155x75.txt: Asus Zenfone 4 Selfie Lite ZB553KL 155.70 X 75.90
+50_161x75.txt: Honor Magic8 RSR Porsche Design 161.20 X 75.00
+52_164x77.txt: Samsung Galaxy Note20 Ultra 5G 164.80 X 77.20
+5_105x57.txt: Samsung Galaxy Pocket NEO S5310 105.00 X 57.80
+5_169x79.txt: Xiaomi Redmi Note 17 India China 169.70 X 79.10
+5_190x120.txt: Samsung Galaxy TAB T-Mobile T849 190.10 X 120.50
+5_190x120.txt: Samsung P1010 Galaxy TAB WI-FI 190.10 X 120.50
+5_193x122.txt: Samsung Galaxy TAB 2 7.0 P3100 193.70 X 122.40
+5_193x122.txt: Samsung Galaxy TAB 2 7.0 P3110 193.70 X 122.40
+5_193x122.txt: Samsung P6200 Galaxy TAB 7.0 Plus 193.70 X 122.40
+5_193x122.txt: Samsung P6210 Galaxy TAB 7.0 Plus 193.70 X 122.40
+5_194x130.txt: Blackberry 4G Playbook Hspa Plus 194.00 X 130.00
+5_42x42.txt: Motorola Moto 360 42MM 2ND GEN 42.00 X 42.00
+5_42x42.txt: Huawei Watch Ultimate Design Spring 42.90 X 42.90
+5_53x45.txt: Xiaomi MI Watch Revolve Active 53.40 X 45.90
+63_145x72.txt: Spice MI-506 Stellar Mettle Icon 145.00 X 72.90
+65_158x75.txt: Xiaomi Redmi 5 Plus Redmi Note 5 158.50 X 75.50
+65_158x75.txt: Xiaomi Redmi Note 5 AI Dual Camera 158.60 X 75.40
+65_163x74.txt: Xiaomi Redmi Note 11T PRO Plus 163.60 X 74.30
+6_110x60.txt: Samsung Galaxy POP Plus S5570I 110.40 X 60.60
+6_138x70.txt: Karbonn Titanium Mach TWO S360 138.00 X 70.50
+6_139x68.txt: Huawei Ascend P7 Sapphire Edition 139.80 X 68.80
+6_152x79.txt: Spice MI-535 Stellar Pinnacle PRO 152.00 X 79.00
+6_157x72.txt: Huawei Mate 20 RS Porsche Design 157.80 X 72.30
+6_158x80.txt: Samsung Galaxy Xcover Fieldpro 158.50 X 80.70
+6_246x161.txt: Samsung Galaxy TAB A8 10.5 2021 246.80 X 161.90
+6_256x175.txt: Samsung Galaxy TAB 2 10.1 Cdma 256.60 X 175.30
+6_256x175.txt: Samsung Galaxy TAB 2 10.1 P5100 256.60 X 175.30
+6_256x175.txt: Samsung Galaxy TAB 2 10.1 P5110 256.60 X 175.30
+6_256x175.txt: Samsung Galaxy TAB 10.1 LTE I905 256.70 X 175.30
+6_256x175.txt: Samsung P7500 Galaxy TAB 10.1 3G 256.70 X 175.30
+6_38x33.txt: Apple Watch Edition 38MM 1ST GEN 38.60 X 33.30
+6_38x33.txt: Apple Watch Series 1 Aluminum 38MM 38.60 X 33.30
+6_38x33.txt: Apple Watch Series 2 Aluminum 38MM 38.60 X 33.30
+6_38x33.txt: Apple Watch Sport 38MM 1ST GEN 38.60 X 33.30
+6_46x39.txt: Apple Watch Series 10 Aluminum 46.00 X 39.00
+6_46x39.txt: Apple Watch Series 11 Aluminum 46.00 X 39.00
+72_162x76.txt: Xiaomi Redmi Note 12 Discovery 162.90 X 76.00
+72_162x76.txt: Xiaomi Redmi Note 12 PRO Speed 162.90 X 76.00
+74_144x72.txt: Micromax Canvas Juice 2 AQ5001 144.00 X 72.70
+74_144x72.txt: Micromax Canvas Spark 4G Q4201 144.00 X 72.70
+74_144x72.txt: Samsung Galaxy Grand Prime Duos TV 144.70 X 72.40
+74_144x72.txt: Samsung Galaxy Grand Prime Plus 144.80 X 72.10
+74_144x72.txt: Micromax Canvas Evok Power Q4260 144.30 X 72.40
+75_162x77.txt: Samsung Galaxy A8 Star A9 Star 162.40 X 77.00
+75_162x77.txt: Honor Magic7 RSR Porsche Design 162.70 X 77.10
+76_162x74.txt: Motorola Moto G Stylus 5G 2025 162.20 X 74.80
+76_162x74.txt: Xiaomi Redmi Note 14 PRO 5G India 162.30 X 74.40
+76_162x74.txt: Motorola Moto G Stylus 5G 2024 162.60 X 74.80
+76_162x74.txt: Xiaomi Redmi Note 14 PRO Plus 5G 162.50 X 74.70
+76_162x74.txt: Xiaomi Redmi Note 14 PRO Plus 5G India 162.50 X 74.70
+7_125x66.txt: Samsung I9105 Galaxy S II Plus 125.30 X 66.10
+7_135x68.txt: Spice MI-491 Stellar Virtuoso PRO 135.00 X 68.00
+7_135x68.txt: Panasonic Lumix Smart Camera CM1 135.40 X 68.00
+7_144x75.txt: Alcatel ONE Touch Scribe HD-LTE 144.00 X 75.00
+7_163x73.txt: ZTE Axon 40 Ultra Space Edition 163.30 X 73.60
+7_174x83.txt: Ulefone Armor 28 Ultra Thermal 174.20 X 83.60
+7_184x83.txt: Blackview Xplore 1 Walkie Talkie 184.00 X 83.00
+7_243x176.txt: Samsung Galaxy TAB 4 10.1 2015 243.40 X 176.40
+7_243x176.txt: Samsung Galaxy TAB 3 10.1 P5200 243.10 X 176.10
+7_243x176.txt: Samsung Galaxy TAB 3 10.1 P5210 243.10 X 176.10
+7_243x176.txt: Samsung Galaxy TAB 3 10.1 P5220 243.10 X 176.10
+7_44x44.txt: Samsung Galaxy Watch Active2 Aluminum 44.00 X 44.00
+7_44x44.txt: LG Watch Urbane 2ND Edition LTE 44.50 X 44.50
+81_143x71.txt: Micromax Canvas Selfie Lens Q345 143.00 X 71.00
+8_106x49.txt: Sony Ericsson G700 Business Edition 106.00 X 49.00
+8_148x77.txt: Spice MI-505 Stellar Horizon PRO 148.00 X 77.20
+8_148x77.txt: Samsung Galaxy Note 3 NEO Duos 148.40 X 77.40
+8_157x81.txt: Microsoft Lumia 640 XL Dual SIM 157.90 X 81.50
+8_157x81.txt: Microsoft Lumia 640 XL LTE Dual SIM 157.90 X 81.50
+8_168x75.txt: Motorola Moto G Stylus 5G 2022 168.90 X 75.80
+8_263x180.txt: Asus Transformer PAD Infinity 700 263.00 X 180.80
+8_263x180.txt: Asus Transformer PAD Infinity 700 3G 263.00 X 180.80
+8_42x36.txt: Apple Watch Series 1 Aluminum 42MM 42.50 X 36.40
+8_42x36.txt: Apple Watch Series 2 Aluminum 42MM 42.50 X 36.40
+8_42x36.txt: Apple Watch Edition Series 2 42MM 42.60 X 36.50
+9_119x58.txt: Spice MI-426 Smart FLO Mettle 4.0X 119.90 X 58.00
+9_119x63.txt: Spice MI-356 Smart FLO Mettle 3.5X 119.90 X 63.00
+9_130x68.txt: Samsung Galaxy S Lightray 4G R940 130.00 X 68.00
+9_133x68.txt: Spice MI-492 Stellar Virtuoso PRO Plus 133.80 X 68.20
+9_152x73.txt: Asus Zenfone MAX Plus M1 ZB570TL 152.60 X 73.00
+9_162x73.txt: Motorola Moto G Stylus 5G 2023 162.80 X 73.80
+9_241x185.txt: Apple Ipad 3 WI-FI Plus Cellular 241.20 X 185.70
+9_241x185.txt: Apple Ipad 4 WI-FI Plus Cellular 241.20 X 185.70
+9_241x185.txt: Prestigio Multipad 4 Quantum 9.7 241.50 X 185.00
+9_241x185.txt: Prestigio Multipad 4 Quantum 9.7 Colombia 241.50 X 185.00
